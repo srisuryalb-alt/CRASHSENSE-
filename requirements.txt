@@ -1,0 +1,13 @@
+streamlit
+opencv-python
+numpy
+pandas
+moviepy
+tensorflow
+torch
+torchvision
+speechrecognition
+pyaudio
+google-cloud-speech
+wave
+scipy

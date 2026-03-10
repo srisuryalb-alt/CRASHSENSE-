@@ -1,0 +1,17 @@
+run then# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local uploads and temporary files
+uploads/*
+!uploads/.gitkeep
+
+# Environments
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
